@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 38 | 13 |
+| 39 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (13)
+- [Uncategorized](#uncategorized) (14)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (5)
 - [constructive algorithms](#constructive-algorithms) (8)
@@ -45,6 +45,7 @@
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/Smyle-Goyal/CodeForces/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.cpp) |
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/Smyle-Goyal/CodeForces/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.cpp) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/Smyle-Goyal/CodeForces/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/Smyle-Goyal/CodeForces/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 
 ### bitmasks
 
